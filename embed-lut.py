@@ -21,7 +21,7 @@
 #
 # SPDX-License-Identifier: MIT
 #
-# Copyright (c) 2026 Andrew C. Swift
+# Copyright (c) Andrew Swift
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to
