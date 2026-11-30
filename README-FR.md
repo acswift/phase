@@ -5,6 +5,8 @@
 
 # Color maps de Phase
 
+[Phase](https://apps.apple.com/app/phase-camera/id6759315010) est une app photo pour iPhone. Voici ses color maps, et tout ce qu’il faut pour créer les vôtres.
+
 Les color maps de Phase sont des LUT ([Look-Up Tables](https://aftershoot.com/blog/lut/), ou tables de correspondance).
 
 Une LUT remplace simplement la couleur d’origine de chaque pixel par une nouvelle couleur, prise dans une table de nouvelles valeurs.

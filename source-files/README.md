@@ -38,11 +38,11 @@ Sources of the LUTs available on our main page.
 
 These are included by default in the Photoshop **Color Lookup** panel:
 
-- 3 Strip as `3Strip`
-- Bright Life as `filmstock_50`
-- FE2F3 as `Fuji ETERNA 250D Fuji 3510 (by Adobe)`
-- Lush Life as `Fuji REALA 500D Kodak 2393 (by Adobe)`
-- Orange Teal as `TealOrangePlusContrast`
+- `3Strip` as 3 Strip
+- `filmstock_50` as Bright Life
+- `Fuji ETERNA 250D Fuji 3510 (by Adobe)` as FE2F3
+- `Fuji REALA 500D Kodak 2393 (by Adobe)` as Lush Life
+- `TealOrangePlusContrast` as Orange Teal
 
 There are also many others.
 

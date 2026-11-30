@@ -3,7 +3,32 @@
 
 *[version française](README-FR.md)*
 
+
 # Phase Color Maps
+
+[Phase](https://apps.apple.com/app/phase-camera/id6759315010) is an iPhone camera app. This page provides additional color maps (effects), plus everything needed to make your own.
+
+<details><summary>More about Phase</summary><br>
+
+**Phase** is an iPhone camera app that takes a radically different approach to controlling the camera hardware.
+
+Where most camera apps try to mimic "real" digital cameras in their interface, Phase embraces the touchscreen nature of the iPhone wholeheartedly.
+
+It's made to be used rapidly, thoughtlessly, and to give you absolute control over the final image without being finicky or having a steep learning curve.
+
+Handy sliders let you change the aspect ratio, brightness, zoom, saturation etc. without having to navigate through complex menus.
+
+And, Phase offers an array of built-in effects. **This page** exists to help you add even more effects and even to create your own!
+
+> [Check out Phase on the App Store](https://apps.apple.com/app/phase-camera/id6759315010)
+
+<p align="center">
+  <img src="images/main-capture.png" width="425" alt="Main interface of Phase camera app">
+</p>
+
+---
+
+</details>
 
 Phase color maps are LUTs ([Look-Up Tables](https://aftershoot.com/blog/lut/)).
 
@@ -15,16 +40,27 @@ There are several file formats used for LUTs — Phase uses `.cube` files.
 
 > See also [create your own color map](instructions.md)
 
+You can change which color map is active by long-pressing the effects button at the bottom of the screen.
+
+This menu will be shown:
+
+<p align="center">
+  <img src="images/menu-capture.png" width="300" alt="Effects menu of Phase camera app">
+</p>
+
 ---
 ### Available Color Maps:
+
+![Phase settings, with the list of color maps](images/settings-capture.png)
 
 The PNG images below contain an embedded `.cube` file.
 
 To add one of them to Phase:
 - long-press an image below and select "Copy"
-- long-press in Phase settings and select "Allow Paste"
+- long-press in Phase settings and select "Allow Paste"  
+  (you can paste on an existing color map to replace it)
 
-> You can change the blending mode in Phase settings to create different effects.
+> Changing the blending mode in Phase settings will create different effects
 
 ---
 *Left: original photo · right: color map*
