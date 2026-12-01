@@ -3,52 +3,97 @@
 
 *[English version](instructions.md)*
 
-# Créer un fichier `.cube`
+# Créez vos propres effets
 
-1. téléchargez le fichier Photoshop d’exemple [color-map.psd](color-map.psd)
-   - le défaut visuel est volontaire, pour des raisons de licence
-2. remplacez l’image d’exemple (facultatif)
-3. utilisez le calque de réglage **Courbe de transfert de dégradé** ou **Correspondance de couleurs** pour créer votre effet  
-   - utilisez les modes de fusion si vous le souhaitez
-4. masquez le calque de réglage inutilisé
-5. menu Fichier › Exporter › Tables de correspondance des couleurs…  
-   - points de grille : 64 / élevée  
-   - formats : CUBE
+Une color map de Phase remplace la couleur de chaque pixel par une nouvelle valeur prise dans une **table de correspondance** (en anglais [look-up table](https://aftershoot.com/blog/lut/), ou LUT).
 
------
-##### REMARQUES
+Phase utilise les fichiers `.cube`, le format de LUT le plus courant.
 
-Pour exporter un fichier `.cube`, seuls *deux calques* doivent être visibles dans le fichier Photoshop :
+---
+
+### Créez votre effet dans Photoshop
+
+1. téléchargez [color-map.psd](color-map.psd)
+
+<p align="center">
+<img src="images/color-map.png" alt="color-map.psd" height="300">
+</p>
+
+2. remplacez l’image d’exemple (facultatif)  
+   *pour des raisons de licence, un défaut visuel a été ajouté*
+3. utilisez un calque de réglage pour créer votre effet  
+   - Balance des couleurs, Correction sélective, Correspondance de couleurs, Courbe de transfert de dégradé, Courbes, Exposition, Filtre photo, Isohélie, Mélangeur de couches, Négatif, Niveaux, Noir et blanc, Seuil, Teinte/Saturation ou Vibrance  
+   - choisissez le mode de fusion souhaité
+4. masquez ou supprimez les calques de réglage inutilisés
+5. menu **Fichier › Exporter › Tables de correspondance des couleurs…**
+   - points de grille : `64 / élevée`  
+   - formats : `CUBE`
+
+**Collez le fichier `.cube` dans les réglages de Phase.**
+
+<details><summary>Détails supplémentaires</summary><br>
+
+Phase utilise l’espace colorimétrique `Display P3`. Dans Photoshop :
+- Édition › Convertir en profil… › `Display P3`
+
+Pour exporter un fichier `.cube`, le fichier Photoshop doit contenir *seulement* deux calques visibles :
 - un calque d’arrière-plan
 - un calque de réglage
 
 Pour convertir un calque normal en arrière-plan :
 - Calque › Nouveau › Arrière-plan d’après un calque
 
-Phase applique les color maps dans l’espace colorimétrique Display P3 : un document en Display P3 donne donc les mêmes couleurs dans Phase que dans Photoshop :
-- Édition › Convertir en profil… › Display P3
+</details>
+
+---
+### Coller un fichier `.cube` dans les réglages de Phase
+
+Pour transférer le fichier `.cube` de votre ordinateur vers votre téléphone :
+- envoyez-vous le fichier par message
+- envoyez-vous le fichier par e-mail
+- enregistrez le fichier dans iCloud, puis copiez-le depuis l’app Fichiers de l’iPhone
+
+Une fois le fichier sur votre iPhone :
+1. appuyez longuement sur le fichier et choisissez « Copier »
+2. dans les réglages de Phase, appuyez longuement sur une color map ou un emplacement vide et choisissez « Autoriser le collage »
+3. touchez la nouvelle color map pour la renommer
 
 ---
 ### Créer une color map en PNG (facultatif)
 
-Phase crée lui-même un aperçu pour un fichier `.cube` collé, et lui donne le nom du fichier. Pour donner à une color map sa propre image d’aperçu, un nom en anglais et en français et un mode de fusion — comme les color maps de la page principale — placez le fichier `.cube` dans un PNG :
+*macOS uniquement — pour les habitués du Terminal*
 
-1. dans Photoshop, menu Fichier › Informations sur le fichier…  
-   - `Titre du document` : le nom anglais de la color map  
-   - `Auteur` : son nom français (facultatif)  
-   - `Description` : le mode de fusion, exactement `normal`, `overlay` ou `hard light`
-2. ajoutez un masque de fusion qui masque le calque de réglage sur l’image d’exemple de gauche
+Les color maps de ce site sont accompagnées d’une image d’aperçu :
+
+![Aperçu de la color map Yellow](color-maps/yellow.png)
+
+Pour donner une image d’aperçu à *votre* color map, utilisez le script Python fourni, `embed-lut.py`.
+
+Téléchargez les fichiers suivants *(cherchez le bouton ↓, en haut à droite intitulé « Download raw file »)* :
+- [aqua.psd](source-files/psd/aqua.psd)
+- [embed-lut.py](embed-lut.py)
+
+Ouvrez `aqua.psd` dans Photoshop et :
+1. menu **Fichier › Informations sur le fichier…**  
+   - `Titre du document` : le nom anglais de la color map (16 caractères max.)
+   - `Auteur` : le nom français de la color map (facultatif)
+2. dans le panneau Propriétés, remplacez la LUT `aqua` par votre propre fichier `.cube`
 3. menu Fichier › Enregistrer sous…, format PNG, en cochant **Inclure le profil colorimétrique**  
-   - utilisez Enregistrer sous, pas Exporter : l’export de Photoshop peut laisser de côté les informations sur le fichier
-4. dans le Terminal, placez le fichier `.cube` dans le PNG avec [embed-lut.py](embed-lut.py) :
+   (utiliser « Exporter » supprime le nom de la color map)
 
-```
-python3 -I embed-lut.py apercu.png map.cube color-map.png
-```
+Vous aurez besoin du PNG enregistré à l’étape suivante.
 
-Les noms sont limités à 16 caractères. Si un seul nom est rempli, Phase l’utilise dans les deux langues.
+Pour intégrer le fichier `.cube` dans le PNG, ouvrez le Terminal et :
+1. tapez `python3 -I ` (avec une espace à la fin)
+2. faites glisser dans la fenêtre du Terminal, dans cet ordre :
+   - `embed-lut.py`
+   - le `PNG` enregistré plus haut
+   - le fichier `.cube` exporté
+3. appuyez sur la touche retour dans le Terminal
 
-Réenregistrer le résultat dans Photoshop en retire le fichier `.cube` : modifiez plutôt le PSD et relancez `embed-lut.py`.
+La color map finale apparaîtra à côté du PNG d’origine, avec `.lut` ajouté à son nom.
+
+*Remarque : modifier le PNG final dans Photoshop supprime les informations de la color map*
 
 ---
 ### Autres fichiers `.cube`
@@ -57,17 +102,7 @@ De nombreux sites proposent des fichiers LUT gratuits :
 - [freepresets.com](https://www.freepresets.com/product-category/free-luts-color-lookup-table/)
 - [giggster.com](https://giggster.com/guide/free-luts/)
 
-La plupart des fichiers `.cube` fonctionnent avec Phase — il suffit de les enregistrer dans iCloud pour y accéder depuis votre téléphone.
-
----
-### Utiliser un fichier `.cube` dans Phase
-
-1. sur votre ordinateur : enregistrez le fichier `.cube` dans iCloud
-2. sur votre iPhone : retrouvez le fichier `.cube` dans l’app **Fichiers**
-3. appuyez longuement dessus et choisissez « Copier »  
-   - attendez qu’il se télécharge si nécessaire
-4. appuyez longuement dans les réglages de Phase et choisissez « Autoriser le collage »
-5. touchez la nouvelle color map pour la renommer
+La plupart des fichiers `.cube` fonctionnent avec Phase — voir plus haut pour les copier dans les réglages de Phase.
 
 ---
 
