@@ -6,9 +6,7 @@
 
 # Phase Color Maps
 
-[Phase](https://apps.apple.com/app/phase-camera/id6759315010) is an iPhone camera app. This page provides additional color maps (effects), plus everything needed to make your own.
-
-<details><summary>More about Phase</summary><br>
+<details><summary>what is Phase?</summary><br>
 
 **Phase** is an iPhone camera app that takes a radically different approach to controlling the camera hardware.
 
@@ -18,7 +16,7 @@ It's made to be used rapidly, thoughtlessly, and to give you absolute control ov
 
 Handy sliders let you change the aspect ratio, brightness, zoom, saturation etc. without having to navigate through complex menus.
 
-And, Phase offers an array of built-in effects. **This page** exists to help you add even more effects and even to create your own!
+And, Phase offers an array of built-in effects. **This site** exists to help you add even more effects and to create your own!
 
 > [Check out Phase on the App Store](https://apps.apple.com/app/phase-camera/id6759315010)
 
@@ -26,43 +24,53 @@ And, Phase offers an array of built-in effects. **This page** exists to help you
   <img src="images/main-capture.png" width="425" alt="Main interface of Phase camera app">
 </p>
 
----
-
 </details>
 
-Phase color maps are LUTs ([Look-Up Tables](https://aftershoot.com/blog/lut/)).
+---
 
-A LUT simply replaces the original color of each pixel with a new color from a (look-up) table of new values.
+The Phase camera app comes with exciting visual effects, and this page gives you even more of them!
 
-Depending on how far away the new values are from the old values, a LUT can have a subtle or dramatic effect.
+You'll find:
+- additional effects
+- instructions to create your own effects
+- the original effects (if you want one back that you've replaced)
 
-There are several file formats used for LUTs — Phase uses `.cube` files.
+---
 
-> See also [create your own color map](instructions.md)
+### What's an effect?
 
-You can change which color map is active by long-pressing the effects button at the bottom of the screen.
+Phase effects are called "color maps".
 
-This menu will be shown:
+A color map replaces the color of each pixel with a color from a look-up table of new values.
+
+Depending on how distant the new values are, the effect can be subtle or dramatic.
+
+> See also [create your own effects](instructions.md)
+
+You can change which color map is active by **long-pressing the effects button** <img src="images/effects-button.png" height="20" alt="effects icon">&nbsp; at the bottom of the screen:
 
 <p align="center">
   <img src="images/menu-capture.png" width="300" alt="Effects menu of Phase camera app">
 </p>
 
 ---
-### Available Color Maps:
+### Adding Color Maps
+
+Color maps are the second item in Phase settings:
 
 ![Phase settings, with the list of color maps](images/settings-capture.png)
 
-The PNG images below contain an embedded `.cube` file.
-
-To add one of them to Phase:
-- long-press an image below and select "Copy"
-- long-press in Phase settings and select "Allow Paste"  
-  (you can paste on an existing color map to replace it)
-
-> Changing the blending mode in Phase settings will create different effects
+To add a new one, **long-press an existing color map or empty slot** and tap "Allow Paste".
 
 ---
+### More Color Maps
+
+1. long-press an image below and select "Copy"
+2. long-press an existing color map or empty slot in Phase settings
+3. tap "Allow Paste"
+
+> Changing the "Mode:" in Phase settings will create different effects
+
 *Left: original photo · right: color map*
 
 ##### 3 Strip
@@ -73,6 +81,11 @@ To add one of them to Phase:
 ##### Alien
 
 ![](color-maps/alien.png "Copy this image, then paste into Phase settings.")
+
+---
+##### Aqua
+
+![](color-maps/aqua.png "Copy this image, then paste into Phase settings.")
 
 ---
 ##### Black & White
@@ -159,10 +172,10 @@ To add one of them to Phase:
 
 The color maps, Photoshop files and instructions are licensed under [CC BY 4.0](LICENSE): you may use, change and share them, commercially or not, as long as you credit Phase. The script [embed-lut.py](embed-lut.py) is under the MIT license, written out at the top of the file.
 
-Two exceptions keep their own terms:
+There are two exceptions:
 - the sample photos, licensed from [Vecteezy](https://www.vecteezy.com)
-- the LUTs some color maps are based on, credited in [source-files](source-files/README.md)
+- the source LUTs, credited in [source-files](source-files/README.md)
 
 ---
 
-> See also [create your own color map](instructions.md)
+See also [create your own effects](instructions.md)

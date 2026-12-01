@@ -3,32 +3,74 @@
 
 *[English version](README.md)*
 
+
 # Color maps de Phase
 
-[Phase](https://apps.apple.com/app/phase-camera/id6759315010) est une app photo pour iPhone. Voici ses color maps, et tout ce qu’il faut pour créer les vôtres.
+<details><summary>qu’est-ce que Phase ?</summary><br>
 
-Les color maps de Phase sont des LUT ([Look-Up Tables](https://aftershoot.com/blog/lut/), ou tables de correspondance).
+**Phase** est une app photo pour iPhone qui aborde le contrôle de l’appareil photo de manière radicalement différente.
 
-Une LUT remplace simplement la couleur d’origine de chaque pixel par une nouvelle couleur, prise dans une table de nouvelles valeurs.
+Là où la plupart des apps photo imitent l’interface des « vrais » appareils numériques, Phase tire pleinement parti de l’écran tactile de l’iPhone.
 
-Selon l’écart entre les nouvelles valeurs et les anciennes, une LUT peut avoir un effet subtil ou spectaculaire.
+Elle est faite pour être utilisée vite, sans réfléchir, et pour vous donner un contrôle total sur l’image finale, sans être pointilleuse ni difficile à apprendre.
 
-Il existe plusieurs formats de fichiers pour les LUT — Phase utilise les fichiers `.cube`.
+Des curseurs pratiques permettent de changer le format, la luminosité, le zoom, la saturation, etc. sans passer par des menus compliqués.
 
-> Voir aussi [créer votre propre color map](instructions-fr.md)
+Et Phase propose toute une gamme d’effets intégrés. **Ce site** est là pour vous aider à en ajouter encore plus, et à créer les vôtres !
 
----
-### Color maps disponibles
+> [Découvrez Phase sur l’App Store](https://apps.apple.com/app/phase-camera/id6759315010)
 
-Les images PNG ci-dessous contiennent un fichier `.cube` intégré.
+<p align="center">
+  <img src="images/main-capture.png" width="425" alt="Interface principale de l’app photo Phase">
+</p>
 
-Pour en ajouter une à Phase :
-- appuyez longuement sur une image ci-dessous et choisissez « Copier »
-- appuyez longuement dans les réglages de Phase et choisissez « Autoriser le collage »
-
-> Vous pouvez changer le mode de fusion dans les réglages de Phase pour créer différents effets.
+</details>
 
 ---
+
+L’app photo Phase est livrée avec des effets visuels passionnants, et cette page vous en offre encore plus !
+
+Vous y trouverez :
+- des effets supplémentaires
+- des instructions pour créer vos propres effets
+- les effets d’origine (si vous voulez en récupérer un que vous avez remplacé)
+
+---
+
+### Qu’est-ce qu’un effet ?
+
+Dans Phase, les effets s’appellent des « color maps ».
+
+Une color map remplace la couleur de chaque pixel par une couleur prise dans une table de correspondance (lookup table) de nouvelles valeurs.
+
+Selon l’écart entre les nouvelles valeurs et les anciennes, l’effet peut être subtil ou spectaculaire.
+
+> Voir aussi [créer vos propres effets](instructions-fr.md)
+
+Pour changer de color map, **appuyez longuement sur le bouton des effets** <img src="images/effects-button.png" height="20" alt="icône des effets">&nbsp; en bas de l’écran :
+
+<p align="center">
+  <img src="images/menu-capture.png" width="300" alt="Menu des effets de l’app photo Phase">
+</p>
+
+---
+### Ajouter des color maps
+
+Les color maps sont la deuxième rubrique des réglages de Phase :
+
+![Réglages de Phase, avec la liste des color maps](images/settings-capture.png)
+
+Pour en ajouter une, **appuyez longuement sur une color map existante ou un emplacement vide**, puis touchez « Autoriser le collage ».
+
+---
+### Plus de color maps
+
+1. appuyez longuement sur une image ci-dessous et choisissez « Copier »
+2. appuyez longuement sur une color map existante ou un emplacement vide dans les réglages de Phase
+3. touchez « Autoriser le collage »
+
+> Changer le « Mode : » dans les réglages de Phase crée des effets différents
+
 *À gauche : photo originale · à droite : color map*
 
 ##### 3 Strip
@@ -39,6 +81,11 @@ Pour en ajouter une à Phase :
 ##### Alien
 
 ![](color-maps/alien.png "Copiez cette image, puis collez-la dans les réglages de Phase.")
+
+---
+##### Aqua
+
+![](color-maps/aqua.png "Copiez cette image, puis collez-la dans les réglages de Phase.")
 
 ---
 ##### Black & White
@@ -125,10 +172,10 @@ Pour en ajouter une à Phase :
 
 Les color maps, les fichiers Photoshop et les instructions sont sous licence [CC BY 4.0](LICENSE) : vous pouvez les utiliser, les modifier et les partager, à des fins commerciales ou non, à condition de citer Phase. Le script [embed-lut.py](embed-lut.py) est sous licence MIT, reproduite en tête du fichier.
 
-Deux exceptions gardent leurs propres conditions :
+Il y a deux exceptions :
 - les photos d’exemple, sous licence [Vecteezy](https://www.vecteezy.com)
-- les LUT dont certaines color maps sont tirées, citées dans [source-files](source-files/README.md)
+- les LUT d’origine, citées dans [source-files](source-files/README-FR.md)
 
 ---
 
-> Voir aussi [créer votre propre color map](instructions-fr.md)
+Voir aussi [créer vos propres effets](instructions-fr.md)
